@@ -29,8 +29,8 @@
 
 #### ⭐ Recent stars
 
+- [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs. (today)
+- [edde746/plezy](https://github.com/edde746/plezy) - Modern cross-platform media server client built with Flutter (today)
 - [pp5x/armref](https://github.com/pp5x/armref) - Generate a searchable Arm reference website from Arm XML bundles (4 days ago)
 - [Marvisak/VIctory](https://github.com/Marvisak/VIctory) - An attempt at running GTA VI on PC (5 days ago)
 - [AnyListen/tools-ocr](https://github.com/AnyListen/tools-ocr) - 树洞 OCR 文字识别（一款跨平台的 OCR 小工具） (5 days ago)
-- [huggingface/pybot](https://github.com/huggingface/pybot) - PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules. (5 days ago)
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you (5 days ago)
