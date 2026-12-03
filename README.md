@@ -3,11 +3,11 @@
 
 #### 👷 Check out what I'm currently working on/I recently contributed to
 
-- [mikegerber/miniflux-sieve](https://github.com/mikegerber/miniflux-sieve) - Mark unwanted entries read in your Miniflux RSS reader (5 days ago)
+- [mikegerber/miniflux-sieve](https://github.com/mikegerber/miniflux-sieve) - Mark unwanted entries read in your Miniflux RSS reader (6 days ago)
 - [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (1 week ago)
 - [mikegerber/k3s-rpm](https://github.com/mikegerber/k3s-rpm) - Build Rocky Linux RPMs for k3s (1 week ago)
 - [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (1 week ago)
-- [mikegerber/needrestart-rpm](https://github.com/mikegerber/needrestart-rpm) - Build Fedora and Rocky Linux RPMs for needrestart (1 week ago)
+- [mikegerber/needrestart-rpm](https://github.com/mikegerber/needrestart-rpm) - Build Fedora and Rocky Linux RPMs for needrestart (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -21,16 +21,16 @@
 
 #### 🔨 Latest Pull Requests I published
 
-- [🐛 Don&#39;t silently ignore unknown fields](https://github.com/mikegerber/miniflux-sieve/pull/17) on [mikegerber/miniflux-sieve](https://github.com/mikegerber/miniflux-sieve) (6 days ago)
-- [🤖 GHA: Build on Fedora 45, update Fedora targets](https://github.com/mikegerber/needrestart-rpm/pull/5) on [mikegerber/needrestart-rpm](https://github.com/mikegerber/needrestart-rpm) (1 week ago)
+- [🐛 Don&#39;t silently ignore unknown fields](https://github.com/mikegerber/miniflux-sieve/pull/17) on [mikegerber/miniflux-sieve](https://github.com/mikegerber/miniflux-sieve) (1 week ago)
+- [🤖 GHA: Build on Fedora 45, update Fedora targets](https://github.com/mikegerber/needrestart-rpm/pull/5) on [mikegerber/needrestart-rpm](https://github.com/mikegerber/needrestart-rpm) (2 weeks ago)
 - [🎨 GHA: Make matrix targets an env variable](https://github.com/mikegerber/apt-dater-rpm/pull/3) on [mikegerber/apt-dater-rpm](https://github.com/mikegerber/apt-dater-rpm) (3 weeks ago)
 - [🧹 Build from cwd to make repo files accessible](https://github.com/mikegerber/apt-dater-rpm/pull/2) on [mikegerber/apt-dater-rpm](https://github.com/mikegerber/apt-dater-rpm) (3 weeks ago)
-- [⬆️ Switch to pyproject.toml](https://github.com/mikegerber/run-nagios-passive-check-and-submit/pull/1) on [mikegerber/run-nagios-passive-check-and-submit](https://github.com/mikegerber/run-nagios-passive-check-and-submit) (3 weeks ago)
+- [⬆️ Switch to pyproject.toml](https://github.com/mikegerber/run-nagios-passive-check-and-submit/pull/1) on [mikegerber/run-nagios-passive-check-and-submit](https://github.com/mikegerber/run-nagios-passive-check-and-submit) (4 weeks ago)
 
 #### ⭐ Recent stars
 
-- [Kcrong/tmux-mcp](https://github.com/Kcrong/tmux-mcp) - MCP server for tmux integration (1 day ago)
-- [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs. (3 days ago)
-- [edde746/plezy](https://github.com/edde746/plezy) - Modern cross-platform media server client built with Flutter (3 days ago)
+- [Kcrong/tmux-mcp](https://github.com/Kcrong/tmux-mcp) - MCP server for tmux integration (2 days ago)
+- [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs. (4 days ago)
+- [edde746/plezy](https://github.com/edde746/plezy) - Modern cross-platform media server client built with Flutter (4 days ago)
 - [pp5x/armref](https://github.com/pp5x/armref) - Generate a searchable Arm reference website from Arm XML bundles (1 week ago)
 - [AnyListen/tools-ocr](https://github.com/AnyListen/tools-ocr) - 树洞 OCR 文字识别（一款跨平台的 OCR 小工具） (1 week ago)
