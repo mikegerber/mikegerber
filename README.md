@@ -3,7 +3,7 @@
 
 #### 👷 Check out what I'm currently working on/I recently contributed to
 
-- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (1 day ago)
+- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (2 days ago)
 - [mikegerber/miniflux-sieve](https://github.com/mikegerber/miniflux-sieve) - Mark unwanted entries read in your Miniflux RSS reader (1 week ago)
 - [mikegerber/k3s-rpm](https://github.com/mikegerber/k3s-rpm) - Build Rocky Linux RPMs for k3s (1 week ago)
 - [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (1 week ago)
@@ -25,12 +25,12 @@
 - [🤖 GHA: Build on Fedora 45, update Fedora targets](https://github.com/mikegerber/needrestart-rpm/pull/5) on [mikegerber/needrestart-rpm](https://github.com/mikegerber/needrestart-rpm) (2 weeks ago)
 - [🎨 GHA: Make matrix targets an env variable](https://github.com/mikegerber/apt-dater-rpm/pull/3) on [mikegerber/apt-dater-rpm](https://github.com/mikegerber/apt-dater-rpm) (3 weeks ago)
 - [🧹 Build from cwd to make repo files accessible](https://github.com/mikegerber/apt-dater-rpm/pull/2) on [mikegerber/apt-dater-rpm](https://github.com/mikegerber/apt-dater-rpm) (3 weeks ago)
-- [⬆️ Switch to pyproject.toml](https://github.com/mikegerber/run-nagios-passive-check-and-submit/pull/1) on [mikegerber/run-nagios-passive-check-and-submit](https://github.com/mikegerber/run-nagios-passive-check-and-submit) (4 weeks ago)
+- [⬆️ Switch to pyproject.toml](https://github.com/mikegerber/run-nagios-passive-check-and-submit/pull/1) on [mikegerber/run-nagios-passive-check-and-submit](https://github.com/mikegerber/run-nagios-passive-check-and-submit) (1 month ago)
 
 #### ⭐ Recent stars
 
-- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev (1 day ago)
-- [Kcrong/tmux-mcp](https://github.com/Kcrong/tmux-mcp) - MCP server for tmux integration (3 days ago)
-- [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs. (5 days ago)
-- [edde746/plezy](https://github.com/edde746/plezy) - Modern cross-platform media server client built with Flutter (5 days ago)
-- [pp5x/armref](https://github.com/pp5x/armref) - Generate a searchable Arm reference website from Arm XML bundles (1 week ago)
+- [nix-community/NUR](https://github.com/nix-community/NUR) - Nix User Repository: User contributed nix packages [maintainer=@Pandapip1] (today)
+- [gruntwork-io/terragrunt](https://github.com/gruntwork-io/terragrunt) - Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale. (1 day ago)
+- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev (2 days ago)
+- [Kcrong/tmux-mcp](https://github.com/Kcrong/tmux-mcp) - MCP server for tmux integration (4 days ago)
+- [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs. (6 days ago)
