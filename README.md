@@ -3,11 +3,11 @@
 
 #### 👷 Check out what I'm currently working on/I recently contributed to
 
-- [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) -  Build Fedora and Rocky Linux RPMs for run-nagios-passive-check-and-submit  (1 day ago)
-- [mikegerber/nagios-plugins-check_smart-rpm](https://github.com/mikegerber/nagios-plugins-check_smart-rpm) - Build Fedora and Rocky Linux RPMs for check_smart (1 day ago)
-- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (1 day ago)
-- [mikegerber/imvirt-rpm](https://github.com/mikegerber/imvirt-rpm) - Build Rocky Linux RPMs for imvirt (1 day ago)
-- [mikegerber/k3s-rpm](https://github.com/mikegerber/k3s-rpm) - Build Rocky Linux RPMs for k3s (1 day ago)
+- [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) -  Build Fedora and Rocky Linux RPMs for run-nagios-passive-check-and-submit  (today)
+- [mikegerber/apt-dater-host-rpm](https://github.com/mikegerber/apt-dater-host-rpm) - Build Fedora and Rocky Linux RPMs for apt-dater-host (today)
+- [mikegerber/dtrx-rpm](https://github.com/mikegerber/dtrx-rpm) - Build Fedora and Rocky Linux RPMs for dtrx (today)
+- [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (today)
+- [mikegerber/automysqlbackup-rpm](https://github.com/mikegerber/automysqlbackup-rpm) - Build Fedora and Rocky Linux RPMs for automysqlbackup (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -21,11 +21,11 @@
 
 #### 🔨 Latest Pull Requests I published
 
+- [⚙️ GHA: Re-use Justfile to build](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm/pull/2) on [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) (today)
+- [🐛 Fix build on Rocky 9](https://github.com/mikegerber/dtrx-rpm/pull/3) on [mikegerber/dtrx-rpm](https://github.com/mikegerber/dtrx-rpm) (today)
+- [⬆️ Build on F45, and for 44-46](https://github.com/mikegerber/dtrx-rpm/pull/2) on [mikegerber/dtrx-rpm](https://github.com/mikegerber/dtrx-rpm) (today)
+- [⬆️ Build on F45, and for 44-46](https://github.com/mikegerber/apt-dater-host-rpm/pull/1) on [mikegerber/apt-dater-host-rpm](https://github.com/mikegerber/apt-dater-host-rpm) (today)
 - [🐛 Don&#39;t silently ignore unknown fields](https://github.com/mikegerber/miniflux-sieve/pull/17) on [mikegerber/miniflux-sieve](https://github.com/mikegerber/miniflux-sieve) (1 week ago)
-- [🤖 GHA: Build on Fedora 45, update Fedora targets](https://github.com/mikegerber/needrestart-rpm/pull/5) on [mikegerber/needrestart-rpm](https://github.com/mikegerber/needrestart-rpm) (2 weeks ago)
-- [🎨 GHA: Make matrix targets an env variable](https://github.com/mikegerber/apt-dater-rpm/pull/3) on [mikegerber/apt-dater-rpm](https://github.com/mikegerber/apt-dater-rpm) (3 weeks ago)
-- [🧹 Build from cwd to make repo files accessible](https://github.com/mikegerber/apt-dater-rpm/pull/2) on [mikegerber/apt-dater-rpm](https://github.com/mikegerber/apt-dater-rpm) (3 weeks ago)
-- [⬆️ Switch to pyproject.toml](https://github.com/mikegerber/run-nagios-passive-check-and-submit/pull/1) on [mikegerber/run-nagios-passive-check-and-submit](https://github.com/mikegerber/run-nagios-passive-check-and-submit) (1 month ago)
 
 #### ⭐ Recent stars
 
