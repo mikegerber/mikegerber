@@ -3,11 +3,11 @@
 
 #### 👷 Check out what I'm currently working on/I recently contributed to
 
-- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (today)
-- [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (5 days ago)
-- [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) -  Build Fedora and Rocky Linux RPMs for run-nagios-passive-check-and-submit  (5 days ago)
-- [mikegerber/apt-dater-host-rpm](https://github.com/mikegerber/apt-dater-host-rpm) - Build Fedora and Rocky Linux RPMs for apt-dater-host (6 days ago)
-- [mikegerber/dtrx-rpm](https://github.com/mikegerber/dtrx-rpm) - Build Fedora and Rocky Linux RPMs for dtrx (6 days ago)
+- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (1 day ago)
+- [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (6 days ago)
+- [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) -  Build Fedora and Rocky Linux RPMs for run-nagios-passive-check-and-submit  (6 days ago)
+- [mikegerber/apt-dater-host-rpm](https://github.com/mikegerber/apt-dater-host-rpm) - Build Fedora and Rocky Linux RPMs for apt-dater-host (1 week ago)
+- [mikegerber/dtrx-rpm](https://github.com/mikegerber/dtrx-rpm) - Build Fedora and Rocky Linux RPMs for dtrx (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -21,11 +21,11 @@
 
 #### 🔨 Latest Pull Requests I published
 
-- [✅ test(GHA): Test on 3.16, not 3.16-rc](https://github.com/mikegerber/cbr2cbz/pull/10) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (5 days ago)
-- [✅ Test &#39;uv tool install&#39; from the README](https://github.com/mikegerber/cbr2cbz/pull/8) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (5 days ago)
-- [📝 doc: Add test badge to README](https://github.com/mikegerber/cbr2cbz/pull/7) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (5 days ago)
-- [✅ Add a simple test, and check Python 3.11-3.16 on GHA](https://github.com/mikegerber/cbr2cbz/pull/6) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (5 days ago)
-- [⚙️ GHA: Re-use Justfile to build](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm/pull/2) on [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) (6 days ago)
+- [✅ test(GHA): Test on 3.16, not 3.16-rc](https://github.com/mikegerber/cbr2cbz/pull/10) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (6 days ago)
+- [✅ Test &#39;uv tool install&#39; from the README](https://github.com/mikegerber/cbr2cbz/pull/8) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (6 days ago)
+- [📝 doc: Add test badge to README](https://github.com/mikegerber/cbr2cbz/pull/7) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (6 days ago)
+- [✅ Add a simple test, and check Python 3.11-3.16 on GHA](https://github.com/mikegerber/cbr2cbz/pull/6) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (6 days ago)
+- [⚙️ GHA: Re-use Justfile to build](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm/pull/2) on [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) (1 week ago)
 
 #### ⭐ Recent stars
 
