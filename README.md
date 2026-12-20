@@ -3,11 +3,11 @@
 
 #### 👷 Check out what I'm currently working on/I recently contributed to
 
-- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (today)
-- [mikegerber/k3s-rpm](https://github.com/mikegerber/k3s-rpm) - Build Rocky Linux RPMs for k3s (today)
-- [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (today)
+- [mikegerber/git-annex-duplicates](https://github.com/mikegerber/git-annex-duplicates) -  Find duplicate files in a git-annex repository  (1 day ago)
+- [mikegerber/k3s-rpm](https://github.com/mikegerber/k3s-rpm) - Build Rocky Linux RPMs for k3s (1 day ago)
+- [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) - Convert comic book archives from CBR to CBZ (1 day ago)
 - [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) -  Build Fedora and Rocky Linux RPMs for run-nagios-passive-check-and-submit  (1 week ago)
-- [mikegerber/apt-dater-host-rpm](https://github.com/mikegerber/apt-dater-host-rpm) - Build Fedora and Rocky Linux RPMs for apt-dater-host (1 week ago)
+- [mikegerber/apt-dater-host-rpm](https://github.com/mikegerber/apt-dater-host-rpm) - Build Fedora and Rocky Linux RPMs for apt-dater-host (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -25,11 +25,11 @@
 - [✅ Test &#39;uv tool install&#39; from the README](https://github.com/mikegerber/cbr2cbz/pull/8) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (1 week ago)
 - [📝 doc: Add test badge to README](https://github.com/mikegerber/cbr2cbz/pull/7) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (1 week ago)
 - [✅ Add a simple test, and check Python 3.11-3.16 on GHA](https://github.com/mikegerber/cbr2cbz/pull/6) on [mikegerber/cbr2cbz](https://github.com/mikegerber/cbr2cbz) (1 week ago)
-- [⚙️ GHA: Re-use Justfile to build](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm/pull/2) on [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) (1 week ago)
+- [⚙️ GHA: Re-use Justfile to build](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm/pull/2) on [mikegerber/run-nagios-passive-check-and-submit-rpm](https://github.com/mikegerber/run-nagios-passive-check-and-submit-rpm) (2 weeks ago)
 
 #### ⭐ Recent stars
 
-- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust (5 days ago)
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust (6 days ago)
 - [projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool. (2 weeks ago)
 - [nix-community/NUR](https://github.com/nix-community/NUR) - Nix User Repository: User contributed nix packages [maintainer=@Pandapip1] (2 weeks ago)
 - [gruntwork-io/terragrunt](https://github.com/gruntwork-io/terragrunt) - Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale. (2 weeks ago)
